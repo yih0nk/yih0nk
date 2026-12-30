@@ -1,10 +1,18 @@
 # Yihan Hong
 
-Builder-researcher at USC. I ship AI products, do ML research, and run campus orgs.  
-Most interested in the intersection of AI and things that matter.  
+I'm a computer engineering and CS student at USC. I lead a research project at the FORTIS Lab, building a benchmark for how well models can do scientific discovery. Before that I built personalized AI agents at July AI. These days I'm mostly into post-training and applied AI.
 
-Say hi at 📩: yihanhon@usc.edu  
-My website: [yihan.dev](https://yihan.dev)
+I'm looking for Spring 2027 software engineering and AI internships.
+
+Email: yihanhon@usc.edu  
+Website: [yihan.dev](https://yihan.dev)  
+Work: [yihan.dev/work](https://yihan.dev/work)  
+LinkedIn: [yihan-hon](https://www.linkedin.com/in/yihan-hon)
+
+## What I'm working on
+
+- **[NuMAFFT](https://github.com/BioCode-Commons/NuMAFFT)**: a drop-in replacement for MAFFT, the standard multiple sequence aligner, that runs 10.1–43.9× faster on 32 cores with byte-identical output. It started as [fast-mafft](https://github.com/yih0nk/fast-mafft), my project for USC's algorithms class, and is now part of [BioCode Commons](https://biocode-commons.github.io/). I maintain it.
+- **[Universe](https://yihan.dev/work/universe)**: a benchmark for scientific discovery by AI agents. The agent sees only unlabeled points of light and has to work out the planetary system behind them, then predict its future sky. Research in progress at USC's FORTIS Lab.
 
 ---
 
@@ -13,6 +21,7 @@ My website: [yihan.dev](https://yihan.dev)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
